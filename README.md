@@ -51,8 +51,8 @@ El acceso sin sesión a rutas protegidas provoca redirección a `/login` con el 
 ## Instalación
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd modulo7_portafolio
+git clone https://github.com/miguellucero123/weather-frontend-m3.git
+cd weather-frontend-m3
 npm install
 ```
 
@@ -86,13 +86,13 @@ npm run preview
 
 ## Repositorio público
 
-Actualice el siguiente enlace con el repositorio GitHub oficial de la entrega:
+Repositorio:
 
-`https://github.com/miguellucero123/portafolio_modulo6`
+`https://github.com/miguellucero123/weather-frontend-m3`
 
 ## Documentación complementaria
 
-La carpeta `MODULO7_ENTREGA/` contiene la matriz de requisitos del módulo, el listado de dependencias npm y copias de los manifiestos `package.json` y `package-lock.json` para auditoría o despliegue reproducible.
+La carpeta [`docs/MODULO7_ENTREGA/`](./docs/MODULO7_ENTREGA/) contiene la matriz de requisitos del módulo, el listado de dependencias npm y copias de los manifiestos `package.json` y `package-lock.json` para auditoría o despliegue reproducible. El resto de guías de entrega está en [`docs/`](./docs/).
 
 ## Evolución del código (criterio de ingeniería)
 

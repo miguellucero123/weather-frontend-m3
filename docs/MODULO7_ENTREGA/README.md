@@ -17,7 +17,7 @@ Esta carpeta reúne **la documentación de requisitos**, el **listado de depende
 
 ## Instalación rápida de dependencias (desde la raíz del repo)
 
-En la carpeta **padre** de esta carpeta (`modulo7_portafolio/`):
+Desde la **raíz del repositorio** (`weather-frontend-m3/`):
 
 ```bash
 npm install
@@ -29,8 +29,8 @@ O instalación **reproducible** usando el lockfile:
 npm ci
 ```
 
-En Windows puedes ejecutar `scripts\instalar_dependencias.bat` (desde `MODULO7_ENTREGA`).
+En Windows puedes ejecutar `scripts\instalar_dependencias.bat` (desde `docs\MODULO7_ENTREGA`).
 
 ## Requisito de entrega (ZIP)
 
-Para la entrega académica, comprime el **proyecto completo** (incluyendo `src/`, configuración y, si tu docente lo permite, **sin** `node_modules` para reducir tamaño; basta con `package-lock.json` + `npm install`). Incluye este directorio `MODULO7_ENTREGA/` dentro del ZIP como **anexo de requisitos y dependencias**.
+Para la entrega académica, comprime el **proyecto completo** (incluyendo `src/`, configuración y, si tu docente lo permite, **sin** `node_modules` para reducir tamaño; basta con `package-lock.json` + `npm install`). Incluye este directorio `docs/MODULO7_ENTREGA/` dentro del ZIP como **anexo de requisitos y dependencias**.

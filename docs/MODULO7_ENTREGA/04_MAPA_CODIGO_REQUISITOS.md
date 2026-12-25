@@ -50,4 +50,4 @@ Rutas relativas a la **raíz del repositorio** (`modulo7_portafolio/`).
 | Archivo | Uso |
 |---------|-----|
 | `README.md` | Descripción, rutas auth, GitHub, `npm run dev` |
-| `MODULO7_ENTREGA/` | Esta carpeta: requisitos y dependencias |
+| `docs/MODULO7_ENTREGA/` | Esta carpeta: requisitos y dependencias |
