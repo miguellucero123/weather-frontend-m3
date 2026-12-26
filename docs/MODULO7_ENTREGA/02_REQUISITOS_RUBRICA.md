@@ -79,7 +79,7 @@ Referencia al alcance: **SPA Vue**, **Vue Router**, **Vuex**, autenticación sim
 |------------|--------|
 | Código fuente Vue | `src/` en la raíz del repo |
 | README con sistema de usuarios, rutas, GitHub, ejecución | `README.md` (raíz) + esta carpeta |
-| ZIP del proyecto | Generar manualmente incluyendo `MODULO7_ENTREGA/` |
+| ZIP del proyecto | Generar manualmente incluyendo `docs/MODULO7_ENTREGA/` |
 
 ## Opcional según diseño / rúbrica original
 

@@ -1,6 +1,6 @@
 # ClimaTorre
 
-Aplicación web de tipo SPA (Single Page Application) para consulta de información meteorológica en Torres del Paine (circuitos W y O). El módulo actual incorpora autenticación, gestión de estado global con Vuex y rutas condicionadas por sesión.
+Soy Miguel Lucero y este es mi proyecto **ClimaTorre**: una SPA (Single Page Application) para consultar el clima en Torres del Paine (circuitos W y O). En el módulo actual incorporo autenticación, estado global con Vuex y rutas condicionadas por sesión.
 
 ## Alcance
 
@@ -12,7 +12,7 @@ Aplicación web de tipo SPA (Single Page Application) para consulta de informaci
 
 ## Modelo de usuario y persistencia
 
-El estado de autenticación y las preferencias se gestionan en Vuex (`src/store/index.js`). La persistencia en navegador utiliza las claves indicadas en la tabla siguiente.
+Gestiono el estado de autenticación y las preferencias en Vuex (`src/store/index.js`). La persistencia en el navegador usa las claves de la tabla siguiente.
 
 | Campo en el estado | Contenido |
 |--------------------|-----------|
@@ -34,7 +34,7 @@ El estado de autenticación y las preferencias se gestionan en Vuex (`src/store/
 | `/favoritos` | Autenticado | Listado de lugares marcados como favoritos |
 | `/preferencias-clima` | Autenticado | Configuración de unidad térmica y tema visual |
 
-El acceso sin sesión a rutas protegidas provoca redirección a `/login` con el parámetro `redirect` para retornar tras un inicio de sesión válido.
+Sin sesión, las rutas protegidas redirigen a `/login` con el parámetro `redirect` para volver tras un inicio de sesión válido.
 
 ## Credenciales de prueba (entorno demo)
 
@@ -51,12 +51,10 @@ El acceso sin sesión a rutas protegidas provoca redirección a `/login` con el 
 ## Instalación
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd modulo7_portafolio
+git clone https://github.com/miguellucero123/weather-frontend-m3.git
+cd weather-frontend-m3
 npm install
 ```
-
-Sustituya `<URL_DEL_REPOSITORIO>` por la URL del repositorio público correspondiente a su entrega.
 
 ## Ejecución en desarrollo
 
@@ -64,7 +62,7 @@ Sustituya `<URL_DEL_REPOSITORIO>` por la URL del repositorio público correspond
 npm run dev
 ```
 
-El servidor de desarrollo Vite queda configurado en el puerto **5174** por defecto (`vite.config.js`). URL local: `http://localhost:5174/`. Si el puerto está ocupado, Vite selecciona el siguiente disponible.
+El servidor de desarrollo de Vite queda en el puerto **5174** por defecto (`vite.config.js`). URL local: `http://localhost:5174/`. Si el puerto está ocupado, Vite elige el siguiente disponible.
 
 ## Compilación y vista previa de producción
 
@@ -84,24 +82,22 @@ npm run preview
 | Iconografía | Lucide Vue Next |
 | Estilos | CSS / SCSS (según rutas del proyecto) |
 
-## Repositorio público
+## Repositorio
 
-Actualice el siguiente enlace con el repositorio GitHub oficial de la entrega:
-
-`https://github.com/miguellucero123/portafolio_modulo6`
+Código fuente: [miguellucero123/weather-frontend-m3](https://github.com/miguellucero123/weather-frontend-m3)
 
 ## Documentación complementaria
 
-La carpeta `MODULO7_ENTREGA/` contiene la matriz de requisitos del módulo, el listado de dependencias npm y copias de los manifiestos `package.json` y `package-lock.json` para auditoría o despliegue reproducible.
+En [`docs/MODULO7_ENTREGA/`](./docs/MODULO7_ENTREGA/) documenté la matriz de requisitos del módulo, el listado de dependencias npm y copias de `package.json` y `package-lock.json` para un despliegue reproducible. El resto de guías está en [`docs/`](./docs/).
 
-## Evolución del código (criterio de ingeniería)
+## Mejoras pendientes
 
-Las mejoras propuestas sobre el estado actual se documentan con enfoque de priorización, riesgo y límites respecto a la rúbrica en [`docs/MEJORAS_ENFOQUE_SENIOR.md`](./docs/MEJORAS_ENFOQUE_SENIOR.md). No sustituyen los entregables obligatorios del módulo; sirven como guía para iteraciones posteriores.
+Las mejoras que propongo sobre el estado actual están en [`docs/MEJORAS_ENFOQUE_SENIOR.md`](./docs/MEJORAS_ENFOQUE_SENIOR.md), con criterios de priorización y límites respecto a la rúbrica del módulo.
 
 ## Resolución de incidencias (desarrollo local)
 
-Si otra aplicación en el mismo origen ha registrado un Service Worker en `localhost:5173`, pueden aparecer errores de caché o respuestas inconsistentes. En ese caso: desregistre los Service Workers afectados desde las herramientas de desarrollo del navegador (Application → Service Workers) o utilice una ventana de navegación privada. El uso del puerto 5174 en la configuración de Vite reduce el solapamiento con otros proyectos locales.
+Si otra aplicación en el mismo origen registró un Service Worker en `localhost:5173`, pueden aparecer errores de caché o respuestas inconsistentes. En ese caso, desregistra los Service Workers desde las herramientas de desarrollo del navegador (Application → Service Workers) o usa una ventana privada. El puerto 5174 en Vite reduce el solapamiento con otros proyectos locales.
 
 ---
 
-**Contexto:** proyecto académico — Módulo 7 (autenticación y personalización con Vuex).
+Proyecto académico — Módulo 7 (autenticación y personalización con Vuex).
